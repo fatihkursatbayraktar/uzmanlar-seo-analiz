@@ -1,0 +1,111 @@
+import type { Config } from 'tailwindcss';
+
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        ink: {
+          DEFAULT: '#0a0a0a',
+          950: '#0a0a0a',
+          900: '#141414',
+          800: '#1c1c1e',
+          700: '#2c2c2e',
+          600: '#3a3a3c',
+        },
+        bone: {
+          DEFAULT: '#f5f5f7',
+          50: '#ffffff',
+          100: '#f5f5f7',
+          200: '#e8e8ed',
+          300: '#d2d2d7',
+          400: '#a1a1a6',
+          500: '#86868b',
+          600: '#6e6e73',
+        },
+        accent: {
+          DEFAULT: '#ff6a00',
+          50: '#fff3e8',
+          100: '#ffd9b3',
+          200: '#ffb775',
+          300: '#ff9540',
+          400: '#ff7a1f',
+          500: '#ff6a00',
+          600: '#e55c00',
+          700: '#bf4c00',
+          800: '#993d00',
+          900: '#732e00',
+        },
+        success: '#34c759',
+        warn: '#ff9f0a',
+        danger: '#ff3b30',
+        info: '#0a84ff',
+      },
+      fontFamily: {
+        sans: ['"SF Pro Display"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+        display: ['"SF Pro Display"', '-apple-system', 'sans-serif'],
+        mono: ['"JetBrains Mono"', '"SF Mono"', 'ui-monospace', 'monospace'],
+      },
+      fontSize: {
+        '2xs': ['0.65rem', { lineHeight: '1' }],
+        xs: ['0.75rem', { lineHeight: '1.5' }],
+        sm: ['0.875rem', { lineHeight: '1.5' }],
+        base: ['1rem', { lineHeight: '1.55' }],
+        lg: ['1.125rem', { lineHeight: '1.55' }],
+        xl: ['1.25rem', { lineHeight: '1.4' }],
+        '2xl': ['1.5rem', { lineHeight: '1.3' }],
+        '3xl': ['1.875rem', { lineHeight: '1.2' }],
+        '4xl': ['2.25rem', { lineHeight: '1.15' }],
+        '5xl': ['3rem', { lineHeight: '1.1' }],
+        '6xl': ['3.75rem', { lineHeight: '1.05' }],
+        '7xl': ['4.5rem', { lineHeight: '1.02' }],
+        '8xl': ['6rem', { lineHeight: '1' }],
+        '9xl': ['8rem', { lineHeight: '0.98' }],
+        '10xl': ['10rem', { lineHeight: '0.95' }],
+        hero: ['clamp(64px, 9vw, 180px)', { lineHeight: '0.95', letterSpacing: '-0.04em' }],
+        'hero-sm': ['clamp(48px, 6vw, 112px)', { lineHeight: '1', letterSpacing: '-0.035em' }],
+        eyebrow: ['11px', { lineHeight: '1.4', letterSpacing: '0.18em' }],
+      },
+      letterSpacing: {
+        tightest: '-0.04em',
+        tighter: '-0.03em',
+        tight: '-0.02em',
+        normal: '0',
+        wide: '0.05em',
+        wider: '0.12em',
+        widest: '0.2em',
+      },
+      maxWidth: {
+        slide: '1600px',
+      },
+      backdropBlur: {
+        xl: '24px',
+        '2xl': '40px',
+      },
+      animation: {
+        'fade-up': 'fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        'fade-in': 'fade-in 0.5s ease-out forwards',
+        shimmer: 'shimmer 2.5s linear infinite',
+      },
+      keyframes: {
+        'fade-up': {
+          '0%': { opacity: '0', transform: 'translateY(12px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
+        'fade-in': {
+          '0%': { opacity: '0' },
+          '100%': { opacity: '1' },
+        },
+        shimmer: {
+          '0%': { backgroundPosition: '-200% 0' },
+          '100%': { backgroundPosition: '200% 0' },
+        },
+      },
+      transitionTimingFunction: {
+        'apple': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'apple-out': 'cubic-bezier(0.25, 1, 0.5, 1)',
+      },
+    },
+  },
+  plugins: [],
+} satisfies Config;

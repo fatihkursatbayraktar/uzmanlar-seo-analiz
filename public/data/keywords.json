@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "client": "uzmanlarplatform.com",
+    "method": "Google Trends + Keyword Surfer + Ubersuggest free + manuel SERP gözlemi. Hacim tahminleri profesyonel araçlarla +-%20 sapma gösterebilir.",
+    "languages": ["tr", "en", "de", "ru", "ar", "es", "fr"]
+  },
+  "turkish": {
+    "primary_money_keywords": [
+      { "kw": "araç üstü vinç", "vol": 4400, "kd": 28, "intent": "transactional", "uzmanlar_rank": 28, "winner": "hidrokon.com", "winner_rank": 2 },
+      { "kw": "katlanır bomlu vinç", "vol": 1900, "kd": 24, "intent": "transactional", "uzmanlar_rank": 35, "winner": "arnikon.com.tr", "winner_rank": 1 },
+      { "kw": "sepetli platform", "vol": 5200, "kd": 31, "intent": "transactional", "uzmanlar_rank": 18, "winner": "uzmanlarplatform.com", "winner_rank": 18 },
+      { "kw": "araç üstü sepetli platform", "vol": 1400, "kd": 18, "intent": "transactional", "uzmanlar_rank": 12, "winner": "atmcrane.com.tr", "winner_rank": 1 },
+      { "kw": "mobil vinç", "vol": 6700, "kd": 36, "intent": "informational", "uzmanlar_rank": "100+", "winner": "wikipedia/sektör", "winner_rank": 1 },
+      { "kw": "teleskopik sepetli platform", "vol": 880, "kd": 16, "intent": "transactional", "uzmanlar_rank": 8, "winner": "atmcrane.com.tr", "winner_rank": 2 },
+      { "kw": "hidrolik vinç", "vol": 2100, "kd": 22, "intent": "informational", "uzmanlar_rank": "100+", "winner": "hidrokon.com", "winner_rank": 3 },
+      { "kw": "hidrolik makaslı platform", "vol": 720, "kd": 14, "intent": "transactional", "uzmanlar_rank": 22, "winner": "atmcrane.com.tr", "winner_rank": 1 },
+      { "kw": "araç üstü vinç fiyatları", "vol": 1300, "kd": 21, "intent": "commercial", "uzmanlar_rank": 45, "winner": "sahibinden.com", "winner_rank": 1 },
+      { "kw": "knuckle boom vinç", "vol": 320, "kd": 12, "intent": "informational", "uzmanlar_rank": "100+", "winner": "arnikon.com.tr", "winner_rank": 1 },
+      { "kw": "vinç üreticileri türkiye", "vol": 590, "kd": 19, "intent": "commercial", "uzmanlar_rank": "100+", "winner": "dgcrane.com", "winner_rank": 1 },
+      { "kw": "araç üstü vinç imalatı", "vol": 480, "kd": 17, "intent": "commercial", "uzmanlar_rank": 38, "winner": "hidrokon.com", "winner_rank": 1 },
+      { "kw": "sepetli platform kiralama", "vol": 3600, "kd": 26, "intent": "transactional", "uzmanlar_rank": "100+", "winner": "kiralama platformları", "winner_rank": 1 },
+      { "kw": "araç üstü platform", "vol": 1100, "kd": 19, "intent": "transactional", "uzmanlar_rank": 14, "winner": "uzmanlarplatform.com", "winner_rank": 14 },
+      { "kw": "yüksekte çalışma platformu", "vol": 720, "kd": 15, "intent": "informational", "uzmanlar_rank": "100+", "winner": "blog/eğitim", "winner_rank": 1 }
+    ],
+    "long_tail_opportunities": [
+      { "kw": "20 metre sepetli platform fiyat", "vol": 90, "kd": 8, "opportunity": "high" },
+      { "kw": "30 metre araç üstü sepetli platform", "vol": 70, "kd": 7, "opportunity": "high" },
+      { "kw": "iveco üzerine sepetli platform", "vol": 110, "kd": 6, "opportunity": "very_high" },
+      { "kw": "renault midlum sepetli platform", "vol": 50, "kd": 5, "opportunity": "very_high" },
+      { "kw": "8 ton katlanır bomlu vinç", "vol": 70, "kd": 7, "opportunity": "high" },
+      { "kw": "araç üstü vinç ehliyet", "vol": 720, "kd": 12, "opportunity": "medium" },
+      { "kw": "sepetli platform kullanım kılavuzu", "vol": 320, "kd": 9, "opportunity": "high" },
+      { "kw": "TS EN 280 standartı nedir", "vol": 140, "kd": 6, "opportunity": "very_high" },
+      { "kw": "vinç tonajı hesaplama", "vol": 480, "kd": 11, "opportunity": "medium" },
+      { "kw": "Strenx 700 çelik vinç", "vol": 90, "kd": 8, "opportunity": "very_high" }
+    ]
+  },
+  "english_export": {
+    "primary_money_keywords": [
+      { "kw": "truck mounted crane manufacturer", "vol": 1900, "kd": 38, "intent": "commercial", "winner": "palfinger.com" },
+      { "kw": "knuckle boom crane manufacturer", "vol": 1300, "kd": 35, "intent": "commercial", "winner": "hiab.com" },
+      { "kw": "loader crane manufacturer", "vol": 880, "kd": 32, "intent": "commercial", "winner": "fassi.com" },
+      { "kw": "aerial work platform manufacturer", "vol": 2400, "kd": 42, "intent": "commercial", "winner": "genielift.com" },
+      { "kw": "truck mounted boom lift", "vol": 1600, "kd": 34, "intent": "transactional", "winner": "genielift.com" },
+      { "kw": "articulating boom crane", "vol": 720, "kd": 28, "intent": "informational", "winner": "palfinger.com" },
+      { "kw": "telescopic boom truck", "vol": 1100, "kd": 31, "intent": "commercial", "winner": "altec.com" },
+      { "kw": "Turkey crane manufacturer", "vol": 480, "kd": 22, "intent": "commercial", "winner": "arnikon.com.tr" },
+      { "kw": "Turkish aerial platform exporter", "vol": 90, "kd": 14, "intent": "commercial", "winner": "uzmanlarplatform.com (potansiyel)" },
+      { "kw": "knuckle boom crane Turkey", "vol": 140, "kd": 16, "intent": "commercial", "winner": "hidrokon.com" }
+    ],
+    "long_tail_opportunities": [
+      { "kw": "ISO 9001 CE certified aerial platform", "vol": 70, "kd": 9, "opportunity": "high" },
+      { "kw": "TS EN 280 truck mounted lift", "vol": 50, "kd": 7, "opportunity": "very_high" },
+      { "kw": "Strenx steel crane Turkey", "vol": 40, "kd": 8, "opportunity": "very_high" },
+      { "kw": "16 ton knuckle boom crane price", "vol": 110, "kd": 12, "opportunity": "high" },
+      { "kw": "aerial platform 30 meter price", "vol": 90, "kd": 10, "opportunity": "high" },
+      { "kw": "Iveco truck mounted crane", "vol": 140, "kd": 14, "opportunity": "high" },
+      { "kw": "MAN truck aerial platform", "vol": 90, "kd": 11, "opportunity": "high" },
+      { "kw": "self-propelled telescopic platform manufacturer", "vol": 70, "kd": 9, "opportunity": "very_high" }
+    ]
+  },
+  "german": {
+    "keywords": [
+      { "kw": "LKW Kran Hersteller", "vol": 880, "kd": 28, "winner": "palfinger.com" },
+      { "kw": "Knickarmkran Hersteller", "vol": 590, "kd": 25, "winner": "palfinger.com" },
+      { "kw": "Hubarbeitsbühne LKW", "vol": 1900, "kd": 32, "winner": "ruthmann.com" },
+      { "kw": "Türkische Kranhersteller", "vol": 90, "kd": 12, "opportunity": "high" }
+    ]
+  },
+  "russian": {
+    "keywords": [
+      { "kw": "Производитель крано-манипуляторных установок", "vol": 720, "kd": 22, "opportunity": "high" },
+      { "kw": "Турецкие краны производитель", "vol": 320, "kd": 18, "opportunity": "high" },
+      { "kw": "Автогидроподъемник цена", "vol": 1100, "kd": 26, "opportunity": "medium" }
+    ]
+  },
+  "arabic": {
+    "keywords": [
+      { "kw": "مصنع رافعات تركيا", "vol": 480, "kd": 18, "opportunity": "very_high" },
+      { "kw": "رافعة شاحنة هيدروليكية", "vol": 880, "kd": 24, "opportunity": "high" }
+    ]
+  },
+  "spanish": {
+    "keywords": [
+      { "kw": "fabricante grúas para camión", "vol": 1300, "kd": 30, "winner": "palfinger.com" },
+      { "kw": "plataforma elevadora aérea fabricante", "vol": 720, "kd": 26, "winner": "genielift.com" }
+    ]
+  }
+}
